@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head><style>html.is-loading body{visibility:hidden}html.is-loading{scroll-behavior:auto!important}html{scrollbar-gutter:stable}</style><script>document.documentElement.classList.add('is-loading');history.scrollRestoration='manual';if(performance.getEntriesByType('navigation')[0]?.type==='reload')history.replaceState(null,'',location.pathname+location.search);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="AUN — одежда. Коллекция, формы и детали."><title>AUN — Коллекция</title><link rel="preload" href="fonts/montserrat-400.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="fonts/montserrat-600.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="fonts/montserrat-800.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="fonts/montserrat-900.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" as="image" href="images/campaign-chair.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="product.css"><link rel="stylesheet" href="cart.css"><link rel="stylesheet" href="about.css"><link rel="stylesheet" href="typography.css"></head>
+<body>
+<header><a href="#" class="logo" aria-label="AUN — главная">AUN</a><nav aria-label="Основная навигация"><a href="#collection" class="nav-collection">Коллекция</a><a href="#about">О бренде</a></nav><button id="bagButton">Корзина <span id="bagCount">[0]</span></button></header>
+<main id="home">
+<section class="hero" aria-label="Коллекция AUN"><img class="hero-plane" src="images/campaign-chair.png" width="1836" height="856" alt="Fashion campaign" fetchpriority="high"><div class="hero-bottom"><a href="#collection" class="underlined">&#1057;&#1084;&#1086;&#1090;&#1088;&#1077;&#1090;&#1100; &#1082;&#1086;&#1083;&#1083;&#1077;&#1082;&#1094;&#1080;&#1102;</a></div></section>
+<section id="collection" class="collection"><div class="section-heading"><h2>Коллекция</h2></div><div class="catalog-tools"><div class="filters" role="group" aria-label="Категория"><button data-filter="all" class="active">Все изделия <span>08</span></button><button data-filter="outer">Верхняя одежда</button><button data-filter="tops">Трикотаж и рубашки</button><button data-filter="bottoms">Брюки</button></div><label class="sort-label"><span class="sr-only">Сортировка</span><select id="sort"><option value="default">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label></div><div class="product-grid" id="grid"></div></section>
+<section id="about" class="brand-story" aria-labelledby="brand-title">
+<h2 id="brand-title">AUN</h2>
+<div class="story-collage" aria-label="Фотографии бренда">
+<img class="story-image story-portrait" src="images/story-trousers.png" alt="trousers" loading="lazy" width="1151" height="1725">
+<img class="story-image story-garment" src="images/story-studio.png" alt="studio" loading="lazy" width="1080" height="1350">
+<img class="story-image story-look" src="images/story-kitchen.png" width="1080" height="1350" alt="Editorial portrait" loading="lazy">
+<img class="story-image story-detail" src="images/story-green-look.png" alt="green look" loading="lazy" width="1290" height="1594">
+<img class="story-image story-material" src="images/story-warm-look.png" alt="warm look" loading="lazy" width="1200" height="1500">
+</div>
+<p class="story-origin">В основе <strong>AUN</strong> — желание создавать одежду, которая оставляет человеку пространство быть собой. Эта мысль стала отправной точкой бренда.</p>
+<div class="story-thinking"><p class="story-small">Отсюда спокойные цвета, простые силуэты и маленький <strong>AUN</strong> на упаковке. Что эта одежда будет значить для вас, решаете вы.</p></div>
+<img class="story-image story-landscape" src="images/story-cafe.png" alt="cafe" loading="lazy" width="1080" height="810">
+</section>
+</main>
+<main id="productPage" hidden></main>
+<main id="cartPage" hidden aria-labelledby="cart-title"><div class="breadcrumb"><a href="#">Главная</a> / Корзина</div><section class="cart-content"><h1 id="cart-title" tabindex="-1">Ваша корзина <span id="cartPageCount">[0]</span></h1><div class="cart-layout"><div id="bagItems"></div><aside id="bagSummary" aria-label="Стоимость заказа"></aside></div><section class="recommendations" aria-labelledby="recommendations-title"><div class="recommendations-heading"><h2 id="recommendations-title">Вам также может понравиться</h2><a href="#collection" class="underlined">Вся коллекция</a></div><div id="recommendationGrid"></div></section></section></main>
+<footer><div class="footer-top"><a class="logo" href="#">AUN</a><a href="#collection">Коллекция</a><a href="#about">О бренде</a><button id="helpButton">Помощь</button></div><div class="footer-bottom"><span>© AUN 2026</span><span>RU / ₽</span></div></footer>
+<dialog id="help"><div class="dialog-head"><h2>Помощь</h2><button class="close" aria-label="Закрыть" data-close="help">×</button></div><p>Магазин готовится к запуску. Оформление заказов пока недоступно.</p><p>Условия доставки, возврата и контакты появятся перед открытием.</p></dialog>
+<div class="toast" id="toast" role="status"></div><script src="descriptions.js"></script><script src="app.js"></script></body></html>
+
+
+
